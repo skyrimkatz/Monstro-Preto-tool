@@ -3,8 +3,8 @@
   "mex:Jaguar Plushie": true,
   "mex:Dahlia": true,
   "cay:Banana Orchid": true,
-  "cay:Stingray Plushie": true,
-  "can:Xanax": false,
+  "cay:Stingray Plushie": false,
+  "can:Xanax": true,
   "can:Wolverine Plushie": true,
   "can:Crocus": true,
   "haw:Orchid": true,
@@ -15,16 +15,16 @@
   "arg:Monkey Plushie": true,
   "arg:Ceibo Flower": true,
   "swi:Edelweiss": true,
-  "swi:Chamois Plushie": true,
+  "swi:Chamois Plushie": false,
   "jap:Xanax": false,
   "jap:Cherry Blossom": true,
   "chi:Panda Plushie": true,
   "chi:Peony": true,
   "uae:Camel Plushie": true,
   "uae:Tribulus Omanense": true,
-  "sou:Xanax": true,
+  "sou:Xanax": false,
   "sou:Lion Plushie": true,
-  "sou:African Violet": false
+  "sou:African Violet": true
  },
  "armory": {}
 }
