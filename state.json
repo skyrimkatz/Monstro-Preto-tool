@@ -1,6 +1,6 @@
 {
  "foreign": {
-  "mex:Jaguar Plushie": false,
+  "mex:Jaguar Plushie": true,
   "mex:Dahlia": true,
   "cay:Banana Orchid": true,
   "cay:Stingray Plushie": true,
@@ -16,7 +16,7 @@
   "arg:Ceibo Flower": true,
   "swi:Edelweiss": true,
   "swi:Chamois Plushie": true,
-  "jap:Xanax": false,
+  "jap:Xanax": true,
   "jap:Cherry Blossom": true,
   "chi:Panda Plushie": false,
   "chi:Peony": true,
