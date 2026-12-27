@@ -7,9 +7,9 @@
   "can:Xanax": true,
   "can:Wolverine Plushie": false,
   "can:Crocus": true,
-  "haw:Orchid": false,
+  "haw:Orchid": true,
   "uni:Xanax": true,
-  "uni:Nessie Plushie": true,
+  "uni:Nessie Plushie": false,
   "uni:Heather": true,
   "uni:Red Fox Plushie": true,
   "arg:Monkey Plushie": true,
@@ -17,14 +17,14 @@
   "swi:Edelweiss": true,
   "swi:Chamois Plushie": true,
   "jap:Xanax": false,
-  "jap:Cherry Blossom": true,
+  "jap:Cherry Blossom": false,
   "chi:Panda Plushie": true,
   "chi:Peony": true,
   "uae:Camel Plushie": false,
-  "uae:Tribulus Omanense": false,
-  "sou:Xanax": true,
+  "uae:Tribulus Omanense": true,
+  "sou:Xanax": false,
   "sou:Lion Plushie": true,
-  "sou:African Violet": true
+  "sou:African Violet": false
  },
  "armory": {}
 }
